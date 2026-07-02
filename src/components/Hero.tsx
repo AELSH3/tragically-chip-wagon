@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { siteConfig } from "../data/siteConfig";
+import heroImg from "../assets/chip-wagon-truck.png";
 
 const badges: { label: string; icon: ReactNode }[] = [
   {
@@ -41,12 +42,13 @@ const badges: { label: string; icon: ReactNode }[] = [
 
 export default function Hero() {
   return (
-    <section className="relative flex min-h-[85vh] items-center overflow-hidden bg-brand-navy">
-      <div className="absolute inset-0 bg-gradient-to-br from-brand-navy via-brand-navy-light to-brand-dark" />
-      <div className="absolute inset-0 opacity-10">
-        <div className="absolute top-1/4 -left-20 h-80 w-80 rounded-full bg-brand-amber blur-3xl" />
-        <div className="absolute right-0 bottom-1/4 h-96 w-96 rounded-full bg-brand-red blur-3xl" />
-      </div>
+    <section className="relative flex min-h-[85vh] items-center overflow-hidden">
+      <img
+        src={heroImg}
+        alt="Tragically Chip Wagon food truck parked in a park"
+        className="absolute inset-0 h-full w-full object-cover"
+      />
+      <div className="absolute inset-0 bg-gradient-to-r from-brand-navy/90 via-brand-navy/75 to-brand-navy/40" />
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-24 sm:px-6 lg:py-32">
         <div className="max-w-2xl">
